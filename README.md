@@ -2,13 +2,14 @@
 
 <h1>Hi, I'm Mithran A 👋</h1>
 <h3>AI & ML Engineer &nbsp;·&nbsp; Backend Developer &nbsp;·&nbsp; Research Enthusiast</h3>
-<p><i>B.E. Computer Science (AI & ML) · Chennai Institute of Technology</i></p>
+<p><i>B.E. CSE (AI & ML) · Chennai Institute of Technology · CGPA 7.5</i></p>
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithran-a-4ab1ab280/)
 [![Email](https://img.shields.io/badge/Email-Reach%20Out-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mithrana.aiml2024@citchennai.net)
 [![GitHub](https://img.shields.io/badge/GitHub-Mithran--07-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Mithran-07)
+[![Medium](https://img.shields.io/badge/Medium-Read-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@Mithran)
 [![Profile Views](https://komarev.com/ghpvc/?username=Mithran-07&style=flat-square&color=00d4ff&label=Profile+Views)](https://github.com/Mithran-07)
 
 </div>
@@ -17,9 +18,9 @@
 
 ## About
 
-I'm a **3rd-year B.E. Computer Science Engineering** student specialising in **Artificial Intelligence & Machine Learning** at Chennai Institute of Technology. My work sits at the intersection of applied research and production engineering — I design systems that go from model training to real-world deployment.
+I'm a **B.E. Computer Science Engineering** student (2024–2028) specialising in **Artificial Intelligence & Machine Learning** at Chennai Institute of Technology. My work sits at the intersection of applied research and production engineering — I design systems that go from model training to real-world deployment.
 
-My current research focuses on **medical imaging AI** (dermoscopic skin lesion classification using dual-branch CNNs with Grad-CAM explainability) and **privacy-preserving FinTech systems** with federated learning. I'm equally comfortable deep in a training loop as I am designing a scalable FastAPI backend.
+I completed the **AICTE AI-ML Virtual Internship** (Google for Developers) with a **Grade-O (Outstanding)**, and have shipped 5+ end-to-end AI projects spanning **computer vision, FinTech, RegTech, and healthcare IoT**. My current research focuses on **medical imaging AI** (dermoscopic skin lesion classification with dual-branch CNNs and Grad-CAM explainability) alongside ongoing self-initiated research.
 
 ---
 
@@ -27,33 +28,41 @@ My current research focuses on **medical imaging AI** (dermoscopic skin lesion c
 
 | Area | Focus |
 |------|--------|
-| 🔬 Medical AI | Dermoscopic skin lesion classification — dual-branch CNN on ISIC/HAM10000 datasets with Focal Loss and Grad-CAM |
-| 🛡️ Regulatory AI | AI-powered AML & financial audit systems with federated learning architectures |
-| 🤖 MLOps | End-to-end pipelines for deploying, monitoring, and retraining production ML models |
-| 🌐 Multi-Agent Systems | Exploring LLM-based agent frameworks for automation and decision support |
+| 🔬 Medical AI | Dermoscopic skin lesion classification — dual-branch CNN (EfficientNet-B4) on HAM10000, with patient-level splitting, attention-based feature fusion & Grad-CAM |
+| 🛡️ RegTech / FinTech | Transaction auditing & fraud detection — anomaly detection, duplicate-payment & policy-violation checks, risk scoring dashboards |
+| 🩺 Healthcare IoT | Wearable wound-monitoring patch — sensor-to-cloud ML inference pipeline |
+| 🌐 Open Innovation | Multi-stakeholder platforms connecting NGOs, government bodies, students & mentors |
+| 🤖 Agentic AI | Exploring multi-agent orchestration frameworks (LangGraph, CrewAI, MCP) for automation and decision support |
 | 🔒 AI Security | Vulnerability analysis and AI-driven cybersecurity tooling |
 
 ---
 
 ## Featured Projects
 
+### 🌉 InnoBridge — Social Open Innovation Ecosystem
+`MERN · GitHub API · REST APIs · React.js`
+Platform connecting NGOs, government bodies, students & mentors to solve real-world problems via open-source collaboration. Integrates the GitHub API for version control, PR workflows, and contributor tracking, with role-based access, project discovery, and mentor matching.
+
+### 🩹 BIO PATCH — Wearable Health Monitoring
+`IoT · ESP32 · Python · Random Forest · SVM · ANN · BLE/Wi-Fi`
+Self-initiated wearable patch integrating pH, temperature & moisture sensors for continuous, non-invasive wound assessment via ML classifiers. Full pipeline: sensors → ESP32 → wireless → cloud → ML inference → real-time alerts for patients and doctors.
+
+### 💰 FIN AUDIT — Transaction Auditing & Fraud Detection
+`Python · XGBoost · Isolation Forest · Autoencoders · Flask · Power BI`
+End-to-end system that audits transactions and detects fraud, duplicate payments & policy violations, outputting risk scores and interactive dashboards.
+
 ### 🧠 Skin Lesion Classification — Medical AI Research
-Deep learning system for dermoscopic image analysis using a dual-branch CNN architecture. Incorporates Focal Loss to handle class imbalance, Grad-CAM for explainability, and trained on the ISIC / HAM10000 datasets with a focus on non-melanoma classification.
+`PyTorch · CUDA · EfficientNet-B4 · OpenCV · Grad-CAM`
+Deep learning framework for skin lesion classification using a dual-branch CNN architecture on the HAM10000 dataset, with patient-level data splitting, attention-based feature fusion, mixed-precision training, and explainable AI.
 
-### 💰 AI Financial Audit System — FinTech
-Automated financial audit pipeline leveraging AI for anomaly detection, regulatory compliance checks, and risk scoring. Built for accuracy and auditability in high-stakes financial environments.
+---
 
-### 🌉 InnoBridge — Full-Stack MERN Platform
-A collaborative innovation platform connecting students, researchers, and industry mentors. Full MERN stack with RESTful APIs, JWT authentication, and role-based access control.
+## Experience
 
-### 🖐️ AI Hand Gesture Mouse — Computer Vision
-Real-time gesture recognition system using OpenCV and MediaPipe to control the mouse cursor via hand gestures — no hardware required beyond a webcam.
-
-### 🚦 AI Traffic Management System
-Intelligent traffic signal optimisation using computer vision and reinforcement learning principles to reduce congestion and improve urban traffic flow.
-
-### 🩺 Smart BioPatch — IoT Research
-Research-stage wearable health monitoring system combining IoT sensor data with ML inference for real-time biometric analysis.
+- **AICTE AI-ML Virtual Internship** — Google for Developers · *Apr–May 2025* · **Grade: O (Outstanding)**
+  10-week structured programme covering core ML, deep learning, and real-world applications.
+- **AICTE Cybersecurity Virtual Internship** — Google for Developers · *Nov 2025* · **Grade: O (Outstanding)**
+  10-week structured programme covering core cybersecurity concepts and real-world applications.
 
 ---
 
@@ -62,23 +71,24 @@ Research-stage wearable health monitoring system combining IoT sensor data with 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**AI / ML / DL**
+**AI / ML / DL / Agentic AI**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF6F00?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
+![AWS Bedrock AgentCore](https://img.shields.io/badge/AWS%20Bedrock%20AgentCore-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
 **Backend & APIs**
 
@@ -86,25 +96,30 @@ Research-stage wearable health monitoring system combining IoT sensor data with 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 **Databases**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=flat-square&logo=firebase)
+![Vector DBs](https://img.shields.io/badge/Vector%20DBs-6E56CF?style=flat-square)
+
+**Core CS**
+
+![DSA](https://img.shields.io/badge/DSA-4B8BBE?style=flat-square)
+![OOPS](https://img.shields.io/badge/OOPS-4B8BBE?style=flat-square)
+![DBMS](https://img.shields.io/badge/DBMS-4B8BBE?style=flat-square)
+![OS](https://img.shields.io/badge/OS-4B8BBE?style=flat-square)
+![CN](https://img.shields.io/badge/CN-4B8BBE?style=flat-square)
+![Distributed Systems](https://img.shields.io/badge/Distributed%20Systems-4B8BBE?style=flat-square)
 
 **Cloud, DevOps & Tools**
 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0072C6?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 ---
 
@@ -112,9 +127,14 @@ Research-stage wearable health monitoring system combining IoT sensor data with 
 
 - 🥇 **FinTech Track Hackathon Winner** — Built an AI-powered financial compliance solution under 24 hours
 - 🏁 **Multiple National Hackathon Finalist** — Consistent top performer across competitive AI/ML challenges
-- 📚 **Active ML Research** — Medical AI and Regulatory AI research with real dataset experimentation
-- 🎓 **AICTE-EduSkills Intern** — AI & ML and Cybersecurity tracks
-- 📜 **7 Professional Certifications** — Spanning ML, Deep Learning, Cloud, and Cybersecurity
+- 🎓 **Grade-O (Outstanding)** in both AICTE AI-ML and AICTE Cybersecurity Virtual Internships (Google for Developers)
+- 📜 **7 Professional Certifications** — including AWS Cloud Practitioner Essentials, GeeksforGeeks' Mastering Generative AI & ChatGPT, and Udemy's Complete Data Science, ML, NLP & DL Bootcamp
+
+---
+
+## Languages
+
+Tamil · Hindi (Native) · English · Telugu (Spoken) · Japanese (N4)
 
 ---
 
@@ -135,17 +155,17 @@ Research-stage wearable health monitoring system combining IoT sensor data with 
 
 ## Currently Exploring
 
-- Large Language Models & Prompt Engineering for production use cases
-- Multi-Agent AI Systems and orchestration frameworks
+- Multi-agent AI orchestration (LangGraph, CrewAI, MCP, AWS Bedrock AgentCore)
+- Retrieval-Augmented Generation (RAG) & production LLM applications
 - Advanced Computer Vision beyond classification (detection, segmentation, generation)
-- Cloud-Native MLOps — CI/CD for ML, model registries, drift monitoring
 - AI Security and adversarial robustness
+- Distributed systems for scalable ML infrastructure
 
 ---
 
 ## Let's Collaborate
 
-I'm open to collaborating on projects in **AI/ML research**, **computer vision**, **backend systems**, **MLOps**, and **open source**. If you're working on something in these spaces, feel free to reach out.
+I'm open to collaborating on projects in **AI/ML research**, **computer vision**, **backend systems**, **agentic AI**, and **open source**. If you're working on something in these spaces, feel free to reach out.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithran-a-4ab1ab280/)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mithrana.aiml2024@citchennai.net)
