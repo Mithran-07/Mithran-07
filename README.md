@@ -2,7 +2,7 @@
   <img src="./assets/profile-banner.svg" alt="Mithran A — AI engineering, secure systems and applied ML" width="100%">
 </p>
 
-<h1 align="center">Mithran A</h1>
+<h1 align="center">Building intelligence that can be trusted.</h1>
 <p align="center"><strong>AI & ML undergraduate · AI systems developer · Applied research enthusiast</strong></p>
 <p align="center">
   Chennai Institute of Technology · B.E. CSE (AI & ML), 2024–2028
@@ -24,13 +24,22 @@ I care about the parts of AI engineering beyond the model: trust boundaries, rep
 
 **Open to AI/ML, Generative AI and software engineering internships, research collaborations and open-source work.**
 
-## Selected engineering work
+## Project constellation
+
+<p align="center">
+  <a href="https://github.com/Mithran-07/VerityOps-AI"><img width="48%" src="./assets/project-01.svg" alt="VerityOps AI"></a>
+  <a href="https://github.com/Mithran-07/Merge-Flow-AI"><img width="48%" src="./assets/project-02.svg" alt="MergeFlow AI"></a>
+  <a href="https://github.com/Mithran-07/sentinel_vault"><img width="48%" src="./assets/project-03.svg" alt="Sentinel Vault"></a>
+  <a href="https://github.com/Mithran-07/SKIN-LESION"><img width="48%" src="./assets/project-04.svg" alt="DermAI V2"></a>
+</p>
+
+<p align="center"><em>Explore the systems, architecture and evidence behind each project.</em></p>
+
+## Inside the engineering lab
 
 ### 01 · [VerityOps AI](https://github.com/Mithran-07/VerityOps-AI)
 
 **Governance for AI agent execution** · Local research MVP
-
-<a href="https://github.com/Mithran-07/VerityOps-AI"><img src="https://raw.githubusercontent.com/Mithran-07/VerityOps-AI/HEAD/docs/media/verityops-hero-banner.png" alt="VerityOps AI project banner" width="100%"></a>
 
 Separates model-generated proposals from execution authority through deterministic policy authorization, exact-action human consent and atomic evidence receipts. Explores how agent actions can be bounded, inspected and verified.
 
@@ -42,8 +51,6 @@ Separates model-generated proposals from execution authority through determinist
 
 **Semantic Git integration** · Local-first research prototype
 
-<a href="https://github.com/Mithran-07/Merge-Flow-AI"><img src="https://raw.githubusercontent.com/Mithran-07/Merge-Flow-AI/HEAD/docs/media/mergeflow-hero-banner.png" alt="MergeFlow AI project banner" width="100%"></a>
-
 Investigates semantic integration conflicts beyond textual Git merges, combining dependency-aware analysis, bounded candidate repair and independent verification. Focuses on evidence-driven reconciliation rather than unconditional automated merging.
 
 `Python` · `FastAPI` · `React` · `TypeScript` · `Git` · `Docker`
@@ -53,8 +60,6 @@ Investigates semantic integration conflicts beyond textual Git merges, combining
 ### 03 · [Sentinel Vault](https://github.com/Mithran-07/sentinel_vault)
 
 **Credential security and privacy** · Application under development
-
-<a href="https://github.com/Mithran-07/sentinel_vault"><img src="https://raw.githubusercontent.com/Mithran-07/sentinel_vault/HEAD/docs/product/media/sentinel-vault-banner.svg" alt="Sentinel Vault project banner" width="100%"></a>
 
 A credential workspace built around browser-side encryption, encrypted sharing, authentication and session management. The project explores explicit trust boundaries and secure credential workflows.
 
@@ -88,6 +93,19 @@ A research platform comparing dual-branch CNNs with established backbones on HAM
 - **InnoBridge:** Social innovation and collaboration platform.
 
 </details>
+
+## Engineering philosophy
+
+```mermaid
+flowchart LR
+    A[Understand] --> B[Design]
+    B --> C[Build]
+    C --> D[Evaluate]
+    D --> E[Verify]
+    E -. Iterate .-> B
+    classDef node fill:#182342,stroke:#70e8df,color:#f4f7ff
+    class A,B,C,D,E node
+```
 
 ## Technical toolkit
 
